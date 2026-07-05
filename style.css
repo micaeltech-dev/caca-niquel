@@ -1,0 +1,72 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: radial-gradient(circle, #222, #000);
+  color: white;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  font-size: 22px;
+  padding: 12px 25px;
+  background: gold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.slots {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.slots h2 {
+  font-size: 60px;
+  background: #222;
+  border: 3px solid #555;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hud {
+  font-size: 22px;
+  background: #222;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 2px solid gold;
+  margin-bottom: 20px;
+}
+
+#moedas {
+  color: gold;
+  font-weight: bold;
+}
+
+.flash {
+  animation: flash 0.3s;
+}
+
+@keyframes flash {
+  0% { background: #000; }
+  50% { background: gold; }
+  100% { background: #000; }
+}
